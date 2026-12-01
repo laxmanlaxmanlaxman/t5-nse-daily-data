@@ -1,14 +1,14 @@
 {
   "year": 2026,
-  "generatedAt": "2026-11-27T22:18:18Z",
+  "generatedAt": "2026-12-01T04:08:24Z",
   "status": "ok",
   "series": [
     "EQ"
   ],
   "startDate": "2026-01-01",
-  "endDate": "2026-11-27",
-  "latestDate": "2026-11-27",
-  "tradingDays": 237,
+  "endDate": "2026-12-01",
+  "latestDate": "2026-11-30",
+  "tradingDays": 238,
   "tradingDayList": [
     "2026-01-01",
     "2026-01-02",
@@ -246,10 +246,11 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-30"
   ],
-  "rowCount": 594540,
-  "latestRowCount": 2783,
+  "rowCount": 597335,
+  "latestRowCount": 2795,
   "failedDays": [],
   "releaseTag": "nse-daily-2026",
   "files": {
