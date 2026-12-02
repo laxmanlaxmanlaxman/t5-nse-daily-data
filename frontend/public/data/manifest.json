@@ -1,14 +1,14 @@
 {
   "year": 2026,
-  "generatedAt": "2026-12-01T04:08:24Z",
+  "generatedAt": "2026-12-02T11:59:17Z",
   "status": "ok",
   "series": [
     "EQ"
   ],
   "startDate": "2026-01-01",
-  "endDate": "2026-12-01",
-  "latestDate": "2026-11-30",
-  "tradingDays": 238,
+  "endDate": "2026-12-02",
+  "latestDate": "2026-12-02",
+  "tradingDays": 240,
   "tradingDayList": [
     "2026-01-01",
     "2026-01-02",
@@ -247,10 +247,12 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
   ],
-  "rowCount": 597335,
-  "latestRowCount": 2795,
+  "rowCount": 602916,
+  "latestRowCount": 2790,
   "failedDays": [],
   "releaseTag": "nse-daily-2026",
   "files": {
@@ -267,7 +269,8 @@
       "nse_daily_2026_08.csv",
       "nse_daily_2026_09.csv",
       "nse_daily_2026_10.csv",
-      "nse_daily_2026_11.csv"
+      "nse_daily_2026_11.csv",
+      "nse_daily_2026_12.csv"
     ]
   },
   "disclaimer": "Data is sourced from NSE India public reports. Verify figures on nseindia.com before making decisions."
